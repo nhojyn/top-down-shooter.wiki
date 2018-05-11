@@ -9,5 +9,5 @@
 
 **Mob ID** | **Mob**
 ---|---
-1 | ZombieMob
-2 | ZombieBoss
+0 | ZombieMob
+1 | ZombieBoss
