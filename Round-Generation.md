@@ -11,3 +11,4 @@
 ---|---
 0 | ZombieMob
 1 | ZombieBoss
+2 | LaserMachine
