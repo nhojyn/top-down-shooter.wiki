@@ -19,7 +19,9 @@
 ---|---
 0 | ZombieMob
 1 | LaserMachine
-2 |
+2 | Splitter
+3 | Bouncer
+4 | PistolMob
 
 **Boss ID** | **Boss**
 ---|---
