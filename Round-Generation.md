@@ -3,8 +3,10 @@
 1 | **Wave 1:** 8 ZombieMob  
 <wbr> | **Wave 2:** 16 ZombieMob
 2 (Boss) | ZombieBoss
-3 | 
-4 |
+3 | **Wave 1:** 8 ZombieMob, 2 LaserMachine
+<wbr> | **Wave 2:** 4 LaserMachine
+4 | **Wave 1:** 4 ZombieMob, 4 LaserMachine
+<wbr> | **Wave 2:** 4 LaserMachine, 4 Bouncer
 5 (Boss) | BouncerBoss
 6 |
 7 |
