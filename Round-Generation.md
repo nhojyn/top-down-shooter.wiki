@@ -24,6 +24,7 @@
 **Boss ID** | **Boss**
 ---|---
 0 | ZombieBoss
-1 | 
-2 | 
+1 | BouncerBoss
+2 | LaserBoss
+3 | BulletBoss
 
