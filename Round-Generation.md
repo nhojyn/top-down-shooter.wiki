@@ -1,8 +1,8 @@
 **Round Number**| **Mob Spawns/Upgrades** 
 --- | ---
-1 | 
+1 | Wave 1: 8 ZombieMob, Wave 2: 16 ZombieMob
 2 (Boss) | ZombieBoss
-3 |
+3 | 
 4 |
 5 (Boss) | BouncerBoss
 6 |
