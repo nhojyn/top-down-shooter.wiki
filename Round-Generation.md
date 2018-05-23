@@ -1,11 +1,19 @@
 **Round Number**| **Mob Spawns/Upgrades** 
 --- | ---
 1 | 
-2 | 
-3 (Boss) | ZombieBoss
-4 (Upgrade) | Shotgun and Blink
-5 |
+2 (Boss) | ZombieBoss
+3 |
+4 |
+5 (Boss) | BouncerBoss
 6 |
+7 |
+8 |
+9 (Boss) | LaserBoss
+10 |
+11 |
+12 |
+13 |
+14 (Boss) | BulletBoss
 
 **Mob ID** | **Mob**
 ---|---
