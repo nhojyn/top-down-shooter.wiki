@@ -4,19 +4,20 @@
 <wbr> | **Wave 2:** 16 ZombieMob
 2 (Boss) | ZombieBoss
 3 | **Wave 1:** 8 ZombieMob, 2 LaserMachine
-<wbr> | **Wave 2:** 4 LaserMachine
-4 | **Wave 1:** 4 ZombieMob, 4 LaserMachine
-<wbr> | **Wave 2:** 4 LaserMachine, 4 Bouncer
+<wbr> | **Wave 2:** 2 Bouncer, 1 Splitter
+4 | **Wave 1:** 4 Bouncer, 4 ZombieMob
+<wbr> | **Wave 2:** 4 Bouncer, 4 LaserMachine, 4 Splitter
 5 (Boss) | BouncerBoss
-6 |
-7 |
-8 |
+6 | **Wave 1:** 8 Bouncer, 2 LaserMachine
+7 | **Wave 1:** 8 LaserMachine
+8 | **Wave 1:** 16 ZombieMob, 1 Splitter
+<wbr> | **Wave 2:** 6 PistolMob, 2 LaserMachine
 9 (Boss) | LaserBoss
-10 |
-11 |
-12 |
-13 |
-14 (Boss) | BulletBoss
+10 | **Wave 1:** 8 Bouncer, 2 PistolMob
+<wbr> | **Wave 2:** 2 LaserMachine, 2 PistolMob
+11 | **Wave 1:** 8 PistolMob
+<wbr> | **Wave 2:** 8 PistolMob
+12 (Boss) | BulletBoss
 
 **Mob ID** | **Mob**
 ---|---
