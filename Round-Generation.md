@@ -20,7 +20,7 @@
 12 (Boss) | BulletBoss
 
 **Mob ID** | **Mob** | **Skin**
----|---
+---|---|---
 0 | ZombieMob | zombie.png
 1 | LaserMachine | laser_0.png, laser_1.png (shooting)
 2 | Splitter | N/A
@@ -28,7 +28,7 @@
 4 | PistolMob | N/A
 
 **Boss ID** | **Boss** | **Skin**
----|---
+---|---|---
 0 | ZombieBoss | 
 1 | BouncerBoss | N/A
 2 | LaserBoss | N/A
