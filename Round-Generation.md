@@ -29,7 +29,7 @@
 
 **Boss ID** | **Boss** | **Skin**
 ---|---|---
-0 | ZombieBoss | 
+0 | ZombieBoss | zombie.png, zombie_1.png
 1 | BouncerBoss | N/A
 2 | LaserBoss | N/A
 3 | BulletBoss | N/A
