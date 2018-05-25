@@ -19,18 +19,18 @@
 <wbr> | **Wave 2:** 8 PistolMob
 12 (Boss) | BulletBoss
 
-**Mob ID** | **Mob** | **Skin**
----|---|---
-0 | ZombieMob | zombie.png
-1 | LaserMachine | laser_0.png, laser_1.png (shooting)
-2 | Splitter | N/A
-3 | Bouncer | N/A
-4 | PistolMob | N/A
+**Mob ID** | **Mob** | **Skin** | **Score**
+---|---|---|---
+0 | ZombieMob | zombie.png | 10
+1 | LaserMachine | laser_0.png, laser_1.png (shooting) | 30
+2 | Splitter | N/A | 32 (for size 8)
+3 | Bouncer | N/A | 10
+4 | PistolMob | N/A | 20
 
-**Boss ID** | **Boss** | **Skin**
----|---|---
-0 | ZombieBoss | zombie.png, zombie_1.png
-1 | BouncerBoss | N/A
-2 | LaserBoss | N/A
-3 | BulletBoss | N/A
+**Boss ID** | **Boss** | **Skin** | **Score**
+---|---|---|---
+0 | ZombieBoss | zombie.png, zombie_1.png | 200
+1 | BouncerBoss | N/A | 400
+2 | LaserBoss | N/A | 600
+3 | BulletBoss | N/A | 800
 
